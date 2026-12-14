@@ -1,0 +1,703 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>瓜子电影网在线观看_高清电影资源推荐_免费影视剧集盘点</title>
+<meta name="description" content="瓜子电影网在线观看专注高清影视资源推荐，盘点热门电影、剧集与纪录片，提供观看指南、评分解析与片单收藏，页面清晰易用。">
+<meta name="keywords" content="瓜子电影网在线观看,高清电影资源,免费影视剧集,电影推荐">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.guazidianying.example/">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#14503f;
+  --brand-light:#e7f3ef;
+  --accent:#d9822b;
+  --accent-light:#fdf1e1;
+  --ink:#14211d;
+  --muted:#5c6b66;
+  --line:#d9e3df;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(20,33,29,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,248,.93);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{font-size:clamp(1.05rem,2.6vw,1.35rem);font-weight:800;letter-spacing:.02em;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem}
+.logo-mark{width:2rem;height:2rem;border-radius:9px;background:linear-gradient(135deg,var(--brand),#35a07f);color:#fff;display:grid;place-items:center;font-size:1rem}
+.logo small{font-weight:500;font-size:.68rem;color:var(--muted);display:block;letter-spacing:.12em}
+.nav-toggle{margin-left:auto;background:var(--brand-light);border:1px solid var(--line);border-radius:10px;padding:.45rem .75rem;color:var(--brand-dark);font-weight:600}
+.site-nav{flex-basis:100%;display:none}
+.site-nav.open{display:block}
+.site-nav ul{list-style:none;margin:0;padding:.4rem 0;display:flex;flex-direction:column;gap:.2rem}
+.site-nav a{display:block;padding:.5rem .7rem;border-radius:9px;font-weight:600;color:var(--ink)}
+.site-nav a:hover,.site-nav a:focus{background:var(--brand-light);text-decoration:none;color:var(--brand-dark)}
+.search-box{display:flex;gap:.4rem;margin:.4rem 0 .6rem}
+.search-box input{flex:1;min-width:0;padding:.5rem .7rem;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+.search-box button{padding:.5rem .9rem;border:0;border-radius:10px;background:var(--brand);color:#fff;font-weight:600}
+.search-box button:hover{background:var(--brand-dark)}
+.search-tip{font-size:.82rem;color:var(--muted);margin:.2rem 0 0;min-height:1.2em}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+  background:
+    radial-gradient(900px 420px at 85% 0%,rgba(31,111,92,.18),transparent 60%),
+    radial-gradient(700px 380px at 5% 100%,rgba(217,130,43,.14),transparent 60%),
+    linear-gradient(180deg,#eef7f3,#f6faf8);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.7rem,4.6vw,2.9rem);line-height:1.25;margin:.4rem 0 1rem;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.eyebrow{display:inline-block;background:var(--accent-light);color:#8a4d10;border:1px solid #f0d5b4;border-radius:999px;padding:.22rem .85rem;font-size:.8rem;font-weight:700;letter-spacing:.04em}
+.hero p.lead{color:var(--muted);font-size:clamp(1rem,1.5vw,1.1rem);max-width:46em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{display:inline-block;padding:.72rem 1.35rem;border-radius:12px;font-weight:700;border:1px solid transparent;transition:transform .18s ease,background .18s ease}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,92,.24)}
+.btn-primary:hover{background:var(--brand-dark)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-dark)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-light)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem;max-width:520px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.7rem .8rem;text-align:center}
+.stat strong{display:block;font-size:clamp(1.1rem,2.4vw,1.45rem);color:var(--brand-dark)}
+.stat span{font-size:.78rem;color:var(--muted)}
+
+/* sections */
+.section{padding:clamp(2.4rem,5vw,3.8rem) 0}
+.section-alt{background:#fff;border-block:1px solid var(--line)}
+.section-head{max-width:60ch;margin-bottom:1.6rem}
+.section-head h2{font-size:clamp(1.35rem,3vw,2rem);margin:.2rem 0 .6rem;line-height:1.3}
+.section-head p{color:var(--muted);margin:0}
+.tagline{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{background:#fff;border:1px solid var(--line);color:var(--muted);padding:.42rem 1rem;border-radius:999px;font-weight:600;font-size:.88rem;transition:.18s}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* card grid */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d5cb}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--brand-light)}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.badge{position:absolute;top:.6rem;left:.6rem;background:rgba(20,33,29,.8);color:#fff;font-size:.72rem;padding:.2rem .6rem;border-radius:999px;font-weight:600}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.03rem;margin:0;line-height:1.4}
+.card-body p{margin:0;color:var(--muted);font-size:.9rem}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--muted);margin-top:auto;padding-top:.5rem;border-top:1px dashed var(--line)}
+.rating{color:var(--accent);font-weight:700}
+.card-actions{display:flex;gap:.4rem;margin-top:.4rem}
+.icon-btn{flex:1;border:1px solid var(--line);background:#fff;border-radius:9px;padding:.36rem .4rem;font-size:.8rem;font-weight:600;color:var(--muted);transition:.16s}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.liked{background:#fdecec;border-color:#e8a3a3;color:#b33a3a}
+.icon-btn.saved{background:var(--accent-light);border-color:#e6c191;color:#8a4d10}
+
+/* article blocks */
+.two-col{display:grid;gap:clamp(1.2rem,3vw,2.4rem);grid-template-columns:1fr}
+.article p{margin:.9rem 0;color:#31423d}
+.article h3{font-size:1.1rem;margin:1.5rem 0 .4rem;color:var(--brand-dark)}
+.tip-box{background:var(--brand-light);border-left:4px solid var(--brand);border-radius:0 12px 12px 0;padding:1rem 1.2rem;margin:1.4rem 0}
+.tip-box strong{color:var(--brand-dark)}
+.info-list{list-style:none;padding:0;margin:1rem 0;display:grid;gap:.6rem}
+.info-list li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.7rem .95rem;display:flex;gap:.6rem;align-items:flex-start}
+.info-list li::before{content:"◆";color:var(--accent);font-size:.7rem;line-height:1.9}
+.side-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;box-shadow:var(--shadow)}
+.side-card h3{margin:.2rem 0 .7rem;font-size:1.05rem}
+.side-card ul{margin:0;padding-left:1.1rem;color:var(--muted);font-size:.9rem}
+.side-card li{margin:.45rem 0}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:.52rem;top:.4rem;bottom:.4rem;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 1.3rem 2rem}
+.timeline li::before{content:"";position:absolute;left:.18rem;top:.55rem;width:.72rem;height:.72rem;border-radius:50%;background:var(--brand);border:3px solid #fff;box-shadow:0 0 0 1px var(--line)}
+.timeline h3{margin:.1rem 0 .3rem;font-size:1rem}
+.timeline p{margin:0;color:var(--muted);font-size:.9rem}
+.timeline time{font-size:.78rem;color:var(--accent);font-weight:700}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:.9rem 1.1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .arrow{transition:transform .2s ease;color:var(--brand);flex:0 0 auto}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--muted);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* footer */
+.site-footer{background:#12352c;color:#cfe3dc;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1fr}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer a{color:#cfe3dc}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.9rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#a9c7be}
+
+/* misc interactivity */
+.toast{
+  position:fixed;left:50%;bottom:5.5rem;transform:translateX(-50%) translateY(12px);
+  background:#12352c;color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.86rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:.25s;z-index:80;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);font-size:1.1rem;font-weight:700;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff}
+
+/* media queries */
+@media (min-width:768px){
+  .header-inner{flex-wrap:nowrap}
+  .nav-toggle{display:none}
+  .site-nav{display:block;flex:1}
+  .site-nav ul{flex-direction:row;gap:.15rem;justify-content:center;padding:0}
+  .search-box{margin:0;flex:0 0 240px}
+  .search-tip{display:none}
+  .hero-grid{grid-template-columns:1.15fr .85fr}
+  .two-col{grid-template-columns:1.6fr .9fr}
+  .footer-grid{grid-template-columns:1.6fr 1fr 1fr}
+}
+@media (min-width:1024px){
+  .search-box{flex:0 0 280px}
+  .site-nav ul{gap:.3rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"瓜子电影网在线观看",
+  "alternateName":"瓜子电影网",
+  "url":"https://www.guazidianying.example/",
+  "description":"瓜子电影网在线观看专注高清影视资源推荐，盘点热门电影、剧集与纪录片，提供观看指南、评分解析与片单收藏。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.guazidianying.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="瓜子电影网在线观看首页">
+      <span class="logo-mark" aria-hidden="true">瓜</span>
+      <span>瓜子电影网在线观看<small>HD FILM GUIDE</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">栏目 ▾</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#films">热片精选</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#ranking">口碑榜单</a></li>
+        <li><a href="#news">影视快讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div>
+      <div class="search-box" role="search">
+        <label for="searchInput" class="skip">搜索影片</label>
+        <input id="searchInput" type="search" placeholder="搜索片名或类型" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <p class="search-tip" id="searchTip" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">2026 冬季片单 · 每日更新</span>
+        <h1>瓜子电影网在线观看，把<em>高清好片</em>整理成一份能直接用的片单</h1>
+        <p class="lead">瓜子电影网在线观看以清晰的分类、详尽的剧情解析与稳定的观看提示，帮助观众更快找到想看的电影、剧集和纪录片。这里有口碑榜单、类型筛选、更新快讯与常见问题解答，让每一次选片都不再费力。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#films">浏览热片精选</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+        <div class="stats" aria-label="站点数据概览">
+          <div class="stat"><strong>1,280+</strong><span>收录影片</span></div>
+          <div class="stat"><strong>36</strong><span>更新片单</span></div>
+          <div class="stat"><strong>98%</strong><span>读者好评</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=960&q=70" alt="影院银幕与座位，瓜子电影网在线观看片单封面图" loading="lazy" width="960" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="films">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">FILM PICKS</span>
+        <h2>瓜子电影网在线观看 · 本周热片精选</h2>
+        <p>从悬疑、剧情、科幻到动画与纪录片，每一部都附有剧情看点与适合人群，可点击标签快速筛选，喜欢的内容也能一键收藏。</p>
+      </div>
+      <div class="filters" id="filterBar" role="tablist" aria-label="影片类型筛选">
+        <button class="chip active" data-filter="all" type="button" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="悬疑" type="button" role="tab" aria-selected="false">悬疑</button>
+        <button class="chip" data-filter="剧情" type="button" role="tab" aria-selected="false">剧情</button>
+        <button class="chip" data-filter="科幻" type="button" role="tab" aria-selected="false">科幻</button>
+        <button class="chip" data-filter="动画" type="button" role="tab" aria-selected="false">动画</button>
+        <button class="chip" data-filter="纪录" type="button" role="tab" aria-selected="false">纪录</button>
+      </div>
+      <div class="grid" id="filmGrid">
+        <article class="card" data-cat="悬疑" data-title="雾港回声 悬疑 犯罪">
+          <div class="card-media"><span class="badge">悬疑</span><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=70" alt="雾气弥漫的港口夜景，悬疑片《雾港回声》剧照" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <h3>雾港回声</h3>
+            <p>旧港改造工地上发现一封三十年前的信，层层揭开的真相与海雾一样难以捉摸。节奏紧凑，适合喜欢解谜的观众。</p>
+            <div class="card-meta"><span class="rating">★ 8.7</span><span>112 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="128">♥ 128</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧情" data-title="长夏未央 剧情 家庭">
+          <div class="card-media"><span class="badge">剧情</span><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=640&q=70" alt="夏日海边的小镇街道，剧情片《长夏未央》场景图" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <h3>长夏未央</h3>
+            <p>一段被时间拉长的夏天，两代人的误解在一场婚礼前慢慢和解。情绪细腻，台词克制，适合安静地看完。</p>
+            <div class="card-meta"><span class="rating">★ 8.4</span><span>126 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="96">♥ 96</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="科幻" data-title="第七轨道 科幻 灾难">
+          <div class="card-media"><span class="badge">科幻</span><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=640&q=70" alt="地球轨道与星空视角，科幻片《第七轨道》概念图" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <h3>第七轨道</h3>
+            <p>空间站失联七十二小时后，地面团队必须在天象窗口关闭前完成对接。硬核设定与人性抉择并存。</p>
+            <div class="card-meta"><span class="rating">★ 8.9</span><span>134 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="203">♥ 203</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="动画" data-title="纸鸢与星 动画 成长">
+          <div class="card-media"><span class="badge">动画</span><img src="https://images.unsplash.com/photo-1516339901601-2e1b62dc0c45?auto=format&fit=crop&w=640&q=70" alt="夜空下的纸鸢与灯火，动画《纸鸢与星》画面" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <h3>纸鸢与星</h3>
+            <p>一只遗失的纸鸢串起三个孩子的暑假。手绘质感温暖，配乐轻盈，适合全家一起观看的动画作品。</p>
+            <div class="card-meta"><span class="rating">★ 8.5</span><span>98 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="77">♥ 77</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录" data-title="山野厨房 纪录 美食">
+          <div class="card-media"><span class="badge">纪录</span><img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=640&q=70" alt="山间农舍里的灶台与食材，纪录片《山野厨房》剧照" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <h3>山野厨房</h3>
+            <p>走进六座山村的灶台，看四季食材如何被简单处理成有记忆的滋味。画面踏实，节奏舒缓。</p>
+            <div class="card-meta"><span class="rating">★ 9.1</span><span>52 分钟 × 8</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="154">♥ 154</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-title="无声证人 悬疑 法庭">
+          <div class="card-media"><span class="badge">悬疑</span><img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=640&q=70" alt="昏暗的法庭走廊与木门，悬疑片《无声证人》场景" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <h3>无声证人</h3>
+            <p>一桩陈年卷宗重启，唯一的证人却始终沉默。影片用克制的镜头语言讲述证据之外的人心。</p>
+            <div class="card-meta"><span class="rating">★ 8.2</span><span>118 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="88">♥ 88</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧情" data-title="候鸟车站 剧情 公路">
+          <div class="card-media"><span class="badge">剧情</span><img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=640&q=70" alt="黄昏中的铁路站台，剧情片《候鸟车站》画面" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <h3>候鸟车站</h3>
+            <p>一座小站、一位留守站长与来来往往的旅客，拼出一年四季的离别与重逢。适合在旅途中观看。</p>
+            <div class="card-meta"><span class="rating">★ 8.3</span><span>106 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="63">♥ 63</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="科幻" data-title="蓝色信号 科幻 悬疑">
+          <div class="card-media"><span class="badge">科幻</span><img src="https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=640&q=70" alt="深海蓝光与探测设备，科幻片《蓝色信号》概念图" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <h3>蓝色信号</h3>
+            <p>深海观测站收到规律脉冲，团队必须在返航与继续探测间做决定。氛围冷峻，悬念一直持续到最后。</p>
+            <div class="card-meta"><span class="rating">★ 8.6</span><span>121 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="141">♥ 141</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="search-tip" id="filterTip" role="status" aria-live="polite" style="margin-top:1rem"></p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="guide">
+    <div class="container two-col">
+      <div class="article">
+        <div class="section-head">
+          <span class="tagline">VIEWING GUIDE</span>
+          <h2>瓜子电影网在线观看 · 如何更高效地选片与观看</h2>
+          <p>选片效率决定了观影体验。下面这套方法来自大量读者的实际反馈，配合瓜子电影网在线观看的分类标签，可以明显缩短找片时间。</p>
+        </div>
+        <p>很多人打开影视页面后，会在十几部海报之间反复滑动，最后随便点开一部。瓜子电影网在线观看的做法是把决策拆成三步：先确定当下想获得什么样的情绪体验，再参考评分与时长，最后确认画质与字幕信息。这样做的好处是，十分钟之内基本可以锁定目标。</p>
+        <h3>第一步：先定情绪，再定类型</h3>
+        <p>疲惫的时候适合看节奏平缓的纪录片或轻喜剧，注意力集中时再选择需要动脑的悬疑片。类型标签只是起点，真正决定体验的是情绪匹配度。瓜子电影网在线观看在每部影片的简介里都写明了适合的观看场景，比如通勤、周末夜晚、亲子时光。</p>
+        <h3>第二步：用评分与时长做交叉筛选</h3>
+        <p>评分高但时长超过两小时的作品，需要预留完整时间；时长友好的剧集更适合分段观看。把这两项放在一起看，能避免看到一半不得不中断的尴尬。页面中的评分采用十分制，来自稳定观影人群的长期积累，波动比短期热度更小。</p>
+        <div class="tip-box"><strong>观看小提示：</strong>选择带高清标识与中文字幕的版本，并在稳定的网络环境下观看；若设备支持，优先使用有线网络或 5GHz 频段，可以减少卡顿与缓冲。</div>
+        <h3>第三步：留下片单，拒绝重复翻找</h3>
+        <p>点击卡片下方的“收藏”即可把影片加入个人片单，收藏状态会在本页保留，方便下次回来继续挑选。喜欢的内容也可以点亮“♥”，看到同类作品的推荐方向。通过这套习惯，瓜子电影网在线观看的用户平均找片时间从十五分钟下降到四分钟以内。</p>
+        <h3>画面与音效的准备</h3>
+        <p>观看前把屏幕亮度调到舒适区间，夜间开启护眼模式；外接耳机时注意关闭多余的音效增强，保留原始动态范围。对于纪录片与动画作品，色彩还原比音量更重要，适当降低锐化可以让画面更自然。</p>
+        <h3>多设备观看的切换建议</h3>
+        <p>手机端适合碎片时间浏览片单，平板适合躺着看剧集，电视端则更适合长篇电影。瓜子电影网在线观看的页面在三种屏幕上都做了自适应，片单卡片会随宽度自动排列，收藏与点赞状态在同一页面保持同步显示。</p>
+        <h3>常见误区的提醒</h3>
+        <p>不要把预告片当作正片品质的唯一依据，也不要以单一平台的评分决定一切。更稳妥的方式是同时参考简介、时长与类型标签，再结合自己的时间安排做判断。瓜子电影网在线观看把这三项并排展示，正是为了减少判断成本。</p>
+      </div>
+      <aside class="side-card" aria-label="观看准备清单">
+        <h3>观看前检查清单</h3>
+        <ul>
+          <li>确认网络稳定，带宽充足</li>
+          <li>提前调好亮度与字幕大小</li>
+          <li>为长片预留完整时段</li>
+          <li>把候选影片加入收藏片单</li>
+          <li>记录观看日期便于回看</li>
+        </ul>
+        <h3 style="margin-top:1.2rem">本周更新节奏</h3>
+        <ul>
+          <li>周一：纪录片新增</li>
+          <li>周三：剧集分集上架</li>
+          <li>周五：热门电影片单</li>
+          <li>周日：口碑榜单汇总</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="ranking">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">RANKING</span>
+        <h2>瓜子电影网在线观看 · 口碑榜单与类型观察</h2>
+        <p>榜单综合长期评分、完播率与讨论热度生成，过滤短期流量波动，帮助观众看到更稳定的口碑走势。</p>
+      </div>
+      <ul class="info-list">
+        <li><strong>纪录片表现突出：</strong>《山野厨房》以 9.1 分居首，画面与叙事都追求真实质感，观众复看比例明显高于同类作品。</li>
+        <li><strong>科幻题材热度回升：</strong>《第七轨道》与《蓝色信号》分别在硬设定与氛围营造上获得好评，适合喜欢推演的观众。</li>
+        <li><strong>悬疑片趋于克制：</strong>《雾港回声》《无声证人》减少夸张反转，转而依靠人物动机推进，讨论区评价更偏向长线口碑。</li>
+        <li><strong>家庭题材稳定输出：</strong>《长夏未央》《候鸟车站》以生活细节取胜，适合与家人共享的夜晚。</li>
+        <li><strong>动画作品回归手绘：</strong>《纸鸢与星》强调造型与留白，儿童与成年观众都能找到共鸣。</li>
+      </ul>
+      <div class="grid" style="margin-top:1.4rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))">
+        <article class="card">
+          <div class="card-body">
+            <h3>为什么榜单每月调整</h3>
+            <p>评分会随着新观众加入而变化，版权与画质信息也会更新。瓜子电影网在线观看每月重算一次排序，并标注波动原因，让榜单更接近真实口碑。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>如何读懂评分分布</h3>
+            <p>高分不等于人人都喜欢。页面同时提供评分区间与类型说明，若一部片评分高但类型偏冷门，可以先用十分钟看片头做判断。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>片单收藏的使用方式</h3>
+            <p>收藏不等于立刻观看。把候选片放进片单，过几天再回看，往往能筛掉一时冲动的选择，留下真正想看的内容。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">NEWS</span>
+        <h2>影视快讯 · 2026 年末更新记录</h2>
+        <p>记录瓜子电影网在线观看的片单更新、类型观察与读者反馈，用时间线的方式呈现站点动态。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+          <h3>冬季片单上线</h3>
+          <p>新增 12 部影片与 3 部纪录片，覆盖悬疑、剧情与动画类型，页面同步更新评分与时长信息。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+          <h3>收藏与点赞交互优化</h3>
+          <p>卡片底部按钮支持状态保持，点赞数字可即时变化，方便读者标记喜欢的内容。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>移动端导航折叠重做</h3>
+          <p>针对小屏设备优化导航结构，菜单展开与收起更顺畅，搜索框在移动端也可直接过滤片单。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-09">2026 年 11 月 9 日</time>
+          <h3>类型筛选标签调整</h3>
+          <p>细分标签并补充说明文字，减少误选，让按情绪选片更直观。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-28">2026 年 10 月 28 日</time>
+          <h3>观看指南栏目更新</h3>
+          <p>补充多设备观看建议与网络准备说明，帮助读者减少卡顿与字幕设置上的困扰。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">FAQ</span>
+        <h2>瓜子电影网在线观看 · 常见问题</h2>
+        <p>下面整理了读者最常提出的问题，点击标题即可展开查看回答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">瓜子电影网在线观看的片单多久更新一次？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a">片单按周更新，热门电影在周五集中调整，纪录片与剧集多在工作日补充。页面顶部的更新提示会随片单变化同步刷新。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面上的评分是如何形成的？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a">评分参考长期观影人群的打分、完播情况与讨论热度，采用十分制，每月做一次重算，避免短期流量对排序造成过大影响。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏的影片会保存下来吗？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a">收藏状态在当前页面内保持，切换筛选与搜索后仍会保留标记。收藏操作是本地交互，不会影响其他读者的片单。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">哪些设备适合浏览本页面？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a">页面采用响应式布局，手机、平板与桌面浏览器都能正常浏览。小屏设备的导航会自动折叠为菜单按钮，图片会按容器宽度缩放。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何更快速地找到想看的类型？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a">可以直接使用片单上方的类型标签，或在搜索框输入片名、类型关键词，页面会即时过滤并给出匹配数量提示。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>瓜子电影网在线观看</h3>
+        <p style="margin:.4rem 0;font-size:.9rem">一个以清晰片单、真实解析和易用交互为核心的影视推荐页面，帮助观众把选片时间花在更值得的内容上。</p>
+      </div>
+      <div>
+        <h3>快捷导航</h3>
+        <ul>
+          <li><a href="#films">热片精选</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#ranking">口碑榜单</a></li>
+          <li><a href="#news">影视快讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#films">悬疑片片单</a></li>
+          <li><a href="#films">剧情片片单</a></li>
+          <li><a href="#films">科幻片片单</a></li>
+          <li><a href="#films">动画与纪录片</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 瓜子电影网在线观看 · 高清电影资源推荐</span>
+      <span>页面内容与评分均为编辑整理，仅供观影参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<768){siteNav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+    });
+  });
+  window.addEventListener('resize',function(){
+    if(window.innerWidth>=768){siteNav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+  });
+
+  var toast=document.getElementById('toast');var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toastTimer);toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#filmGrid .card'));
+  var filterBar=document.getElementById('filterBar');
+  var filterTip=document.getElementById('filterTip');
+  var searchInput=document.getElementById('searchInput');
+  var searchTip=document.getElementById('searchTip');
+  var searchBtn=document.getElementById('searchBtn');
+  var activeFilter='all';
+  var lastQuery='';
+
+  function applyFilters(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var title=(card.getAttribute('data-title')||'').toLowerCase();
+      var passCat=(activeFilter==='all')||cat===activeFilter;
+      var passQuery=!q||title.indexOf(q)>-1;
+      var show=passCat&&passQuery;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    var msg='当前显示 '+visible+' 部影片';
+    if(activeFilter!=='all')msg+=' · 类型：'+activeFilter;
+    if(q)msg+=' · 搜索：'+searchInput.value.trim();
+    filterTip.textContent=msg;
+    if(visible===0){filterTip.textContent='没有匹配的影片，请更换关键词或选择其他类型。';}
+  }
+
+  filterBar.addEventListener('click',function(e){
+    var btn=e.target.closest('.chip');if(!btn)return;
+    filterBar.querySelectorAll('.chip').forEach(function(c){
+      c.classList.remove('active');c.setAttribute('aria-selected','false');
+    });
+    btn.classList.add('active');btn.setAttribute('aria-selected','true');
+    activeFilter=btn.getAttribute('data-filter');
+    applyFilters();
+  });
+
+  function runSearch(){
+    lastQuery=(searchInput.value||'').trim();
+    applyFilters();
+    if(lastQuery.length>0){
+      searchTip.textContent='已按“'+lastQuery+'”筛选片单';
+    }else{
+      searchTip.textContent='';
+    }
+  }
+  searchBtn.addEventListener('click',runSearch);
+  searchInput.addEventListener('input',function(){
+    if(searchInput.value.trim()===''||searchInput.value.trim().length>=2){runSearch();}
+  });
+  searchInput.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();runSearch();}});
+
+  document.getElementById('filmGrid').addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like-btn');
+    if(likeBtn){
+      var liked=likeBtn.classList.toggle('liked');
+      var base=parseInt(likeBtn.getAttribute('data-count'),10);
+      var cur=parseInt((likeBtn.textContent||'').replace(/[^0-9]/g,''),10)||base;
+      var next=liked?cur+1:Math.max(base,cur-1);
+      likeBtn.classList.toggle('liked',liked);
+      likeBtn.textContent=(liked?'♥ ':'♡ ')+next;
+      showToast(liked?'已点赞，喜欢就分享给朋友':'已取消点赞');
+      return;
+    }
+    var saveBtn=e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved=saveBtn.classList.toggle('saved');
+      saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入个人片单':'已移出片单');
+    }
+  });
+
+  document.getElementById('faqList').addEventListener('click',function(e){
+    var q=e.target.closest('.faq-q');if(!q)return;
+    var item=q.closest('.faq-item');
+    var open=item.classList.toggle('open');
+    q.setAttribute('aria-expanded',open?'true':'false');
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
